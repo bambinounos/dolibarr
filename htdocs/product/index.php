@@ -498,7 +498,7 @@ if (isModEnabled('stock') && $user->hasRight('stock', 'read')) {
 		// TODO: "search_status" on "/product/stock/list.php" currently only accept a single integer value
 		//print '<a href="'.DOL_URL_ROOT.'/product/stock/list.php?search_status='.Entrepot::STATUS_CLOSED.','.Entrepot::STATUS_OPEN_ALL.'">';
 		//$latestwarehouse .= '<span class="badge">'.$num.'</span>';
-		$latestwarehouse .= '<a href="'.DOL_URL_ROOT.'/product/stock/list.php?sortfield=p.tms&sortorder=DESC" title="'.$langs->trans("FullList").'">';
+		$latestwarehouse .= '<a href="'.DOL_URL_ROOT.'/product/stock/list.php?sortfield=t.tms&sortorder=DESC" title="'.$langs->trans("FullList").'">';
 		$latestwarehouse .= '<span class="badge marginleftonlyshort">...</span>';
 		$latestwarehouse .= '</a>';
 		$latestwarehouse .= '</th><th class="right">';
